@@ -11,4 +11,4 @@ A Genesys surgiu durante um projeto integrador do curso de DSM (Desenvolvimento 
 |<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/b84f1bba-ba08-47ce-bde7-4349cfdb410f" /> | Marianne Valério | [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/marianne-val%C3%A9rio-nunes-701568292/) [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/mariannevalerion) |
 |<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/df6e725e-4b83-4639-894f-7ba0848fd311" />| Francisco Rafael | [![Linkedin Badge](https://img.shields.io/badge/Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-rafael-pires-755958163/) [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/franciscorafaelpires) |
 
-<img width="970" height="1296" alt="image" src="https://github.com/user-attachments/assets/df6e725e-4b83-4639-894f-7ba0848fd311" />
+
